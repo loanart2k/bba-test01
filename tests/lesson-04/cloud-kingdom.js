@@ -20,6 +20,6 @@ const level1 = 25;
 const level2= 30;
 const level3= 45;
 
-totalCoins = (level1 + level2 + level3)%3;
+let totalCoins = (level1 + level2 + level3)%3;
 console.log(totalCoins);
 
